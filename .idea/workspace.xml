@@ -46,6 +46,14 @@
       <option name="presentableId" value="Default" />
       <updated>1761408856289</updated>
     </task>
+    <task id="LOCAL-00001" summary="Changes made in the main branch">
+      <created>1761417153934</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761417153934</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -110,5 +118,9 @@
         <entry key="4aa7d4d4-135b-4405-b66e-e7bde87e586f" value="TOOL_WINDOW" />
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Changes made in the main branch" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changes made in the main branch" />
   </component>
 </project>
